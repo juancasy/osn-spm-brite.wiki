@@ -10,6 +10,9 @@ Lo que varía en cada caso son las estrellas de comparación que ponemos a conti
 * C1 - HD64324
 * C2 - HD64558
 
+### DP UMa
+* C1 - HD64324
+* C2 - HD64558
 
 
  
