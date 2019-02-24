@@ -1,4 +1,3 @@
-# Observers' table 
 
 ### February 2019
 
