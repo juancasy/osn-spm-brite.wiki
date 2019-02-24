@@ -1,5 +1,15 @@
 This page will be continuously updated with the observers assigned to each week (W).
 
+### March 2019
+
+| Week                  | Object(s)             | Observer(s)                    |
+| :-------              | :------:              | -----:                         |
+| W1 [10-13]            | DP UMa                | JCS (in-situ)                  |
+| W2 [28-31]            | DP UMa                | ?                              |
+
+
+***
+
 ### February 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
