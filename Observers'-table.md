@@ -1,3 +1,4 @@
+This page will be continuously updated with the observers assigned to each week (W).
 
 ### February 2019
 
