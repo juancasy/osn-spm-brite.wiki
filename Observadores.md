@@ -1,6 +1,6 @@
 # Observers' table 
 
-## February 2019
+### February 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
