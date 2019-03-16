@@ -14,8 +14,8 @@ This page will be continuously updated with the observers assigned to each week 
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W1 [10-14]            | DP UMa                | JCS (remote)                   |
-| W2 [28-31]            | DP UMa                | ?                              |
+| W1 [10-14]            | HD64491, DP UMa       | JCS (remote)                   |
+| W2 [28-31]            | HD64491, DP UMa       | ?                              |
 
 ***
 
@@ -29,4 +29,3 @@ This page will be continuously updated with the observers assigned to each week 
 
 
 ***
-
