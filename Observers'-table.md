@@ -5,7 +5,7 @@ This page will be continuously updated with the observers assigned to each week 
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W1 [07-11]            | DP UMa                | JPG (7-10), JCS(11)            |
+| W1 [07-11]            | DP UMa                | JPG (7-10), SMR(11)            |
 
 
 ***
