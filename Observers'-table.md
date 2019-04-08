@@ -1,10 +1,20 @@
 This page will be continuously updated with the observers assigned to each week (W).
 
 
+
+### May 2019
+
+| Week                  | Object(s)             | Observer(s)                    |
+| :-------              | :------:              | -----:                         |
+| W1 [06-09]            | DP UMa                | ?                              |
+
+
+
 ### April 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
+| W1 [28-30]            | DP UMa                | JCS                            |
 | W1 [07-11]            | DP UMa                | JPG (7-10), SMR(11)            |
 
 
