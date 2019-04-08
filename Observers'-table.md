@@ -6,7 +6,7 @@ This page will be continuously updated with the observers assigned to each week 
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W1 [06-09]            | DP UMa                | ?                              |
+| W1 [06-09]            | DP UMa, ¿CL Dra?      | ?                              |
 
 
 
