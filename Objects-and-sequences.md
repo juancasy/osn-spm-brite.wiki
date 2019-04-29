@@ -10,7 +10,7 @@ Lo que varía en cada caso son las estrellas de comparación que ponemos a conti
 | HD64558 (C2)          |                       |                                |
 | HD105247 (C1)         | DP UMa                | Feb -  May                     |
 | HD104636 (C2)         |                       |                                |
-| ??????? (C1)          | CL Dra                | May - Jun                      |
-| ??????? (C2)          |                       | May - Jun                      | 
-| ??????? (C1)          | 29 Cyg                |       Jun                      |
-| ??????? (C2)          |                       |       Jun                      | 
+| HD130835 (C1)         | CL Dra                | May - Jun                      |
+| HD129226 (C2)         |                       | May - Jun                      | 
+| HD193369 (C1)         | 29 Cyg                |       Jun                      | Las compraciones utilizadas 
+| HD192538 (C2)         |                       |       Jun                      | en la multicampaña del 1996
