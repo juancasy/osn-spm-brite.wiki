@@ -1,6 +1,8 @@
 En esta página iremos poniendo los objetos que observamos con sus estrellas de comparación y la secuencia que seguimos. Por lo general, la secuencia que se hace es la siguiente: 
 
-    Cielo - Objeto - C1 - C2 - Objeto - C1 - C2 
+    Cielo - C1 - C2 - Objeto - C1 - C2 - ...... - Objeto - C2 -C1 - Cielo. 
+
+después de un parón en las medidas empezad siempre por Cielo - C1 - C2 - Objeto - Cielo -...se necesitan tomar lo antes posible un Cielo por si ha cambiado mucho y las esterllas de referencia que son las que nos dan el cero.
 
 Lo que varía en cada caso son las estrellas de comparación que ponemos a continuación
 
