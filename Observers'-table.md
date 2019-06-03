@@ -1,6 +1,12 @@
 This page will be continuously updated with the observers assigned to each week (W).
 
 
+### June 2019
+
+| Week                  | Object(s)             | Observer(s)                    |
+| :-------              | :------:              | -----:                         |
+| W2 [25-28]            | DP UMa, CL Dra        | ?                            |
+| W1 [07-11]            | DP UMa, CL Dra        | ?                        |
 
 ### May 2019
 
