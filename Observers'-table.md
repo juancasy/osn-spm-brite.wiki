@@ -6,13 +6,13 @@ This page will be continuously updated with the observers assigned to each week 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
 | W2 [25-28]            | DP UMa, CL Dra        | ?                            |
-| W1 [07-11]            | DP UMa, CL Dra        | ?                        |
+| W1 [07-11]            | DP UMa, CL Dra        | (no obs)                        |
 
 ### May 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W2 [26-30]            | DP UMa, CL Dra        | AGH                            |
+| W2 [26-30]            | DP UMa, CL Dra        | AGH (no obs)                            |
 | W1 [06-09]            | DP UMa, CL Dra        | MLM, RG                        |
 
 
