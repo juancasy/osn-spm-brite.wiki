@@ -1,5 +1,11 @@
 This page will be continuously updated with the observers assigned to each week (W).
 
+### July 2019
+
+| Week                  | Object(s)             | Observer(s)                    |
+| :-------              | :------:              | -----:                         |
+| W2 [22-25]            | CL Dra, 29 Cyg        | ?                            |
+| W1 [05-08]            | CL Dra, 29 Cyg        | ?                        |
 
 ### June 2019
 
