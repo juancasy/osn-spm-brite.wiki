@@ -7,11 +7,16 @@ This page will be continuously updated with the observers assigned to each week 
 | W2 [22-25]            | CL Dra, 29 Cyg        | ?                            |
 | W1 [05-08]            | CL Dra, 29 Cyg        | ?                        |
 
+
+***
+Semester #2
+***
+
 ### June 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W2 [25-28]            | DP UMa, CL Dra        | ?                            |
+| W2 [25-28]            | DP UMa, CL Dra        | SMR                            |
 | W1 [07-11]            | DP UMa, CL Dra        | (no obs)                        |
 
 ### May 2019
