@@ -1,5 +1,13 @@
 This page will be continuously updated with the observers assigned to each week (W).
 
+### August 2019
+
+| Week                  | Object(s)             | Observer(s)                    |
+| :-------              | :------:              | -----:                         |
+| W2 [29-31]            | 29 Cyg                | ?                            |
+| W2 [19-23]            | 29 Cyg                | AGH                            |
+| W1 [01-08]            | 29 Cyg                | ?                        |
+
 ### July 2019
 
 | Week                  | Object(s)             | Observer(s)                    |
