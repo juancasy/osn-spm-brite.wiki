@@ -6,7 +6,7 @@ This page will be continuously updated with the observers assigned to each week 
 | :-------              | :------:              | -----:                         |
 | W2 [29-31]            | 29 Cyg                | ?                            |
 | W2 [19-23]            | 29 Cyg                | AGH                            |
-| W1 [01-08]            | 29 Cyg                | ?                        |
+| W1 [01-06]            | 29 Cyg                | ?                        |
 
 ### July 2019
 
