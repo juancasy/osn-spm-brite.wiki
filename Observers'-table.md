@@ -13,7 +13,7 @@ This page will be continuously updated with the observers assigned to each week 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
 | W2 [22-25]            | 29 Cyg                | ?                            |
-| W1 [05-08]            | 29 Cyg                | ?                        |
+| W1 [05-08]            | 29 Cyg                | MLM                        |
 
 
 ***
