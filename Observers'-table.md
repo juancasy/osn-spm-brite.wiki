@@ -4,7 +4,7 @@ This page will be continuously updated with the observers assigned to each week 
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W2 [29-31]            | 29 Cyg                | ?                            |
+| W2 [29-31]            | 29 Cyg                | JPG                            |
 | W2 [19-23]            | 29 Cyg                | AGH                            |
 | W1 [01-06]            | 29 Cyg                | SM                        |
 
