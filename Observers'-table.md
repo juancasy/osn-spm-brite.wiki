@@ -4,9 +4,9 @@ This page will be continuously updated with the observers assigned to each week 
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W3 [28-30]            | XXXXXX                | ARB?                            |
-| W2 [19-22]            | XXXXXX                | JPG                            |
-| W1 [05-08]            | XXXXXX                | SMR                            |
+| W3 [28-30]            | 29 Cyg                | ARB?                            |
+| W2 [19-22]            | 29 Cyg                | JPG                            |
+| W1 [05-08]            | 29 Cyg                | SMR                            |
 
 ### August 2019
 
