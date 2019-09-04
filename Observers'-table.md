@@ -32,7 +32,7 @@ Semester #2
 
 | Week                  | Object(s)             | Observer(s)                    |
 | :-------              | :------:              | -----:                         |
-| W2 [25-28]            | DP UMa, CL Dra        | SMR                            |
+| W2 [25-28]            | 29 Cyg                | SMR                            |
 | W1 [07-11]            | DP UMa, CL Dra        | (no obs)                        |
 
 ### May 2019
