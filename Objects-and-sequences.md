@@ -15,8 +15,8 @@ Lo que varía en cada caso son las estrellas de comparación.
 | col 2 is |    centered   |   $12 |
 | col 3 is | right-aligned |    $1 |
 
-| :-------              | :------:              | -----:                         |
 | Comparison            | Object(s)             | Visibility                     |
+| :-------              | :------:              | -----:                         |
 | HD64324 (C1)          | HD64491               | Jan - mid Feb                  |
 | HD64558 (C2)          |                       |                                |
 | HD105247 (C1)         | DP UMa                | Feb -  May                     |
