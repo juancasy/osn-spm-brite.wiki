@@ -10,6 +10,8 @@ Lo que varía en cada caso son las estrellas de comparación.
 
 
 
+
+| :-------              | :------:              | -----:                         |
 | Comparison            | Object(s)             | Visibility                     |
 | :-------              | :------:              | -----:                         |
 | HD64324 (C1)          | HD64491               | Jan - mid Feb                  |
