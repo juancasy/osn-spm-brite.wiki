@@ -22,7 +22,9 @@ Lo que varía en cada caso son las estrellas de comparación.
 | HD192538 (C2)         |                       |       Jun                      | en la multicampaña del 1996
 
 
-| 2019a                 |                       |                                ||
+***
+
+| 2019a                 |                       |                                |
 | Comparison            | Object(s)             | Visibility                     |
 | :-------              | :------:              | -----:                         |
 | HD64324 (C1)          | HD64491               | Jan - mid Feb                  |
