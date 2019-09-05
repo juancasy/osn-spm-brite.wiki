@@ -9,7 +9,11 @@ Lo que varía en cada caso son las estrellas de comparación.
 
 
 
-
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
 
 | :-------              | :------:              | -----:                         |
 | Comparison            | Object(s)             | Visibility                     |
@@ -21,4 +25,3 @@ Lo que varía en cada caso son las estrellas de comparación.
 | HD144721 (C2)         |                       | May - Jun                      | 
 | HD193369 (C1)         | 29 Cyg                |       Jun                      | Las compraciones utilizadas 
 | HD192538 (C2)         |                       |       Jun                      | en la multicampaña del 1996
-
