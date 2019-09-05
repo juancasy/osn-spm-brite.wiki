@@ -7,7 +7,7 @@ después de un parón en las medidas empezad siempre por Cielo - C1 - C2 - Objet
 Lo que varía en cada caso son las estrellas de comparación.
 
 
-### 2009b
+### 2019b
 
 | Comparison            | Object(s)             | Visibility                     |
 | :-------              | :------:              | -----:                         |
@@ -23,7 +23,7 @@ Lo que varía en cada caso son las estrellas de comparación.
 ***
 
 
-### 2009a
+### 2019a
 | Comparison            | Object(s)             | Visibility                     |
 | :-------              | :------:              | -----:                         |
 | HD64324 (C1)          | HD64491               | Jan - mid Feb                  |
