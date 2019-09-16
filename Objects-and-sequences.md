@@ -11,15 +11,13 @@ Lo que varía en cada caso son las estrellas de comparación.
 
 | Comparison            | Object(s)             | Visibility                     |
 | :-------              | :------:              | -----:                         |
-| HD64324 (C1)          | HD64491               | Jan - mid Feb                  |
-| HD64558 (C2)          |                       |                                |
-| HD105247 (C1)         | DP UMa                | Feb -  May                     |
-| HD104636 (C2)         |                       |                                |
-| HD143914 (C1)         | CL Dra                | May - Jun                      | 
-| HD144721 (C2)         |                       | May - Jun                      | 
-| HD193369 (C1)         | 29 Cyg                |       Jun                      | Las compraciones utilizadas 
-| HD192538 (C2)         |                       |       Jun                      | en la multicampaña del 1996
-
+| HD193369 (C1)         | 29 Cyg                | Jul - Set                      | Las compraciones utilizadas 
+| HD192538 (C2)         |                       |                                | en la multicampaña del 1996
+| HD-(C1)          | UV Ari (HD17093)           |  ?                             |
+| HD- (C2)         |                            |                                |
+| HD- (C1)         | V483 Tau (HD27397)         |  ?                             |
+| HD- (C2)         | V696 Tau (HD27459)         |                                |
+|                  | V775 Tau (HD 27628)        |                                | 
 ***
 
 
