@@ -17,7 +17,7 @@ Lo que varía en cada caso son las estrellas de comparación.
 | HD- (C2)         |                            |                                |
 | HD- (C1)         | V483 Tau (HD27397)         | Nov - Dec ?                    |
 | HD- (C2)         | V696 Tau (HD27459)         |                                |
-|                  | V775 Tau (HD 27628)        |                                | 
+|                  | V775 Tau (HD27628)        |                                | 
 ***
 
 
