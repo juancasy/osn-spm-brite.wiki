@@ -13,8 +13,8 @@ Lo que varía en cada caso son las estrellas de comparación.
 | :-------              | :------:              | -----:                         |
 | HD193369 (C1)         | 29 Cyg                | Jul - Set - Oct                | Las compraciones utilizadas 
 | HD192538 (C2)         |                       |                                | en la multicampaña del 1996
-| HD-(C1)          | UV Ari (HD17093)           | Set - Oct - Nov                 |
-| HD- (C2)         |                            |                                |
+| HD16861 (C1)          | UV Ari (HD17093)      | Set - Oct - Nov                 |
+| HD17285 (C2)          |                       |                                |
 | HD- (C1)         | V483 Tau (HD27397)         | Nov - Dec                      |
 | HD- (C2)         | V696 Tau (HD27459)         |                                |
 |                  | V775 Tau (HD27628)         |                                | 
